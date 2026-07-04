@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Anta&family=Bruno+Ace+SC&family=Cagliostro&family=Carme&family=Cherry+Cream+Soda&family=Convergence&family=Della+Respira&family=Doppio+One&family=GFS+Neohellenic:ital,wght@0,400;0,700;1,400;1,700&family=Gafata&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Happy+Monkey&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Marvel:ital,wght@0,400;0,700;1,400;1,700&family=Passero+One&family=Rosarivo:ital@0;1&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&family=Science+Gothic:wght@100..900&family=Sniglet:wght@400;800&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&family=Teachers:ital,wght@0,400..800;1,400..800&family=Ubuntu+Sans+Mono:ital,wght@0,400..700;1,400..700&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet" />
+        <link rel="shortcut icon" href="hellnah.png" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+        integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+</head>
+
+<body>
+    <div id="video" class="absolute z-100 top-0 left-0 w-full h-[100vh] overflow-x-hidden overflow-y-hidden">
+        <video autoplay muted loop playsinline disablepictureinpicture
+            controlslist="nodownload noplaybackrate noremoteplayback"
+            class="w-full h-full object-cover overflow-x-hidden overflow-y-hidden" src="batsswarm.mp"></video>
+    </div>
+    <div id="cursor" class="h-10 w-10 bg-transparent rounded-full fixed top-0 left-0 z-2 pointer-events-none hidden">
+        <img class="h-full w-full" src="bat-svgrepo-com.svg" alt="" />
+    </div>
+    <main class="selection:bg-slate-900 selection:text-lime-400 overflow-x-hidden bg-red-500 select-none">
+        <div id="page1" class="min-h-screen lg:h-screen w-screen bg-white relative z-0 overflow-hidden">
+            <div class="absolute inset-0 bg-white/35 z-0"></div>
+            <img id="bg" class="absolute inset-0 w-full h-full object-cover opacity-70 -z-1 scale-125" src="grt.jpg"
+                alt="" />
+            <video id="bgvideo" class="absolute inset-0 w-screen h-screen scale-125 opacity-0" muted loop
+                src="rainthunder.mp4"></video>
+
+            <div id="navbar" class="h-[15vh] min-h-[80px] w-full flex justify-center items-center relative py-6 lg:pt-10 z-1">
+                <nav id="navbar"
+                    class="buradmi h-[10vh] min-h-[60px] w-[92%] sm:w-[85%] lg:w-[80%] bg-white/40 shadow-md flex items-center justify-between px-3 sm:px-5 lg:px-8 rounded-lg border-2 black absolute">
+                    <a href="index.html">
+                        <img class="h-8 w-8 md:h-10 md:w-10 lg:h-12 lg:w-12" src="html-16-svgrepo-com.svg" alt="Logo" />
+                    </a>
+                    <div class="hidden md:flex gap-4 lg:gap-8 text-lg">
+                        <a href="#"
+                            class="relative text-lg md:text-xl lg:text-2xl font-bold hover:text-gray-100 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-[-6px] after:w-0 after:h-[3px] after:bg-black after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
+                            About
+                        </a>
+
+                        <a href="#"
+                            class="relative text-lg md:text-xl lg:text-2xl font-bold hover:text-gray-100 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-[-6px] after:w-0 after:h-[3px] after:bg-black after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
+                            Projects
+                        </a>
+
+                        <a href="#"
+                            class="relative text-lg md:text-xl lg:text-2xl font-bold hover:text-gray-100 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-[-6px] after:w-0 after:h-[3px] after:bg-black after:rounded-full after:transition-all after:duration-300 after:ease-out hover:after:w-full">
+                            Contact
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-3 md:gap-4 lg:gap-6">
+                        <a href="https://github.com/Zenitsubavarian" target="_blank">
+                            <img class="h-6 w-6 md:h-7 md:w-7 lg:h-8 lg:w-8" src="github-142-svgrepo-com.svg" alt="GitHub" />
+                        </a>
+                        <img id="darkmode" class="h-6 w-6 md:h-7 md:w-7 lg:h-8 lg:w-8 cursor-pointer" src="dark-mode-svgrepo-com.svg"
+                            alt="Dark Mode" />
+                        <img class="h-6 w-6 md:hidden cursor-pointer" src="menu-alt-svgrepo-com.svg" alt="Menu" />
+                    </div>
+                </nav>
+            </div>
+            <div id="center" class="lg:h-[80vh] h-auto w-full flex flex-col lg:flex-row justify-between items-center lg:overflow-hidden gap-8 lg:gap-0 py-8 lg:py-0 px-4 lg:px-0 z-1">
+                <div id="pfp"
+                    class="h-64 w-64 lg:h-3/5 lg:w-1/3 lg:pr-10 bg-gray-400 rounded-r-full lg:rounded-r-full flex items-center justify-center lg:justify-end z-1 ring-2 ring-black shadow-2xl shadow-black mx-auto lg:mx-0 shrink-0">
+                    <img class="h-48 w-48 lg:h-100 lg:w-100 rounded-full border-2 border-white z-1 " id="profile" src="pfp.png"
+                        alt="Profile" />
+                </div>
+
+                <div id="bio"
+                    class="w-full lg:w-5/12 lg:h-4/4 h-auto bg-transparent rounded-lg flex flex-col items-start gap-6 lg:gap-10 z-1 opacity-100 pt-4 lg:pt-10 ">
+                    <div id="line" class="flex flex-wrap items-end border-l-2 border-black">
+                        <h1 class="words text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-['Science_Gothic'] z-1 pointer-events-none text-black">
+                            Catwoman
+                        </h1>
+                        <div id="below" class="flex items-center gap-1 z-1">
+                            <span id="element" class="words font-['Teachers'] text-base md:text-lg lg:text-2xl z-1 pointer-events-none whitespace-nowrap ">        </span>
+                        </div>
+                    </div>
+                    <p
+                        class="words text-base md:text-lg lg:text-2xl w-full lg:w-fit font-['Winky_Sans'] z-1 pointer-events-none text-black bg-black/5 backdrop-blur-sm rounded-lg">
+                        Hi, I'm Catwoman, a frontend developer passionate about building
+                        sleek, interactive, and high-performance web experiences. I
+                        specialize in HTML, CSS, JavaScript, React, TypeScript, Tailwind
+                        CSS, GSAP, Swiper.js, and Lenis.
+                    </p>
+                    <p
+                        class="words w-full lg:w-fit text-base md:text-lg lg:text-2xl font-['Winky_Sans'] z-1 pointer-events-none subpixel-antialiased textblack bg-black/5 backdrop-blur-sm rounded-lg ">
+                        Creating responsive interfaces with smooth animations and engaging
+                        user experiences. I also have experience with Python, allowing me
+                        to approach problem-solving beyond the frontend. I enjoy
+                        transforming creative ideas into modern, accessible, and visually
+                        polished websites that balance performance with great design.
+                    </p>
+                    <div id="progress"
+                        class="h-full w-full bg-transparent pt-2 pl-2 flex flex-col justify-around items-start border-b-2 border-black relative">
+                        <div id="headline" class="flex items-center">
+                            <div id="arrow" class="">
+                                <img id="break" class="h-10 w-10 md:h-12 md:w-12 lg:h-15 lg:w-15" src="battery-bolt-svgrepo-com.svg" alt="" />
+                            </div>
+                            <h1 class="techno text-2xl md:text-3xl lg:text-4xl font-['Ubuntu_Sans_Mono']">
+                                Used Technologies
+                            </h1>
+                        </div>
+                        <div id="logo" class="flex items-start justify-around flex-col gap-3 lg:gap-0 w-full">
+                            <div class="first flex items-center justify-between w-full">
+                                <div class="flex items-center h-10 w-40 sm:w-50 bg-transparent " id="section2">
+                                    <img class="changes h-8 w-8 md:h-10 md:w-10" src="cursor-alt-svgrepo-com.svg" alt="" />
+                                    <h1
+                                        class="high font-['Sniglet'] cursor-pointer text-lg md:text-xl lg:text-2xl bg-white border-2 border-black rounded-xl px-3 md:px-5">
+                                        GSAP
+                                    </h1>
+                                </div>
+                                <img class="gsap h-10 w-10 md:h-15 md:w-15 rounded-lg opacity-0 duration-300 ease-in-out" src="GSAP.jpg"
+                                    alt="" />
+                            </div>
+                            <div class="first flex items-center justify-between w-full">
+                                <div class="flex items-center h-10 w-40 sm:w-50 bg-transparent" id="section2">
+                                    <img class="changes h-8 w-8 md:h-10 md:w-10 " src="cursor-alt-svgrepo-com.svg" alt="" />
+                                    <h1
+                                        class="high1 font-['Sniglet'] cursor-pointer text-lg md:text-xl lg:text-2xl bg-white border-2 border-black rounded-xl px-3 md:px-5">
+                                        TYPED.JS
+                                    </h1>
+                                </div>
+                                <img class="typed h-10 w-10 md:h-15 md:w-15 rounded-lg opacity-0 duration-300 ease-in-out"
+                                    src="short-message-svgrepo-com.svg" alt="" />
+                            </div>
+                            <div class="first flex items-center justify-between w-full">
+                                <div class="flex items-center h-10 w-full sm:w-100 bg-transparent" id="section2">
+                                    <img class="changes h-8 w-8 md:h-10 md:w-10" src="cursor-alt-svgrepo-com.svg" alt="" />
+                                    <h1
+                                        class="high2 font-['Sniglet'] cursor-pointer text-sm sm:text-lg lg:text-2xl whitespace-normal lg:whitespace-nowrap bg-white border-2 border-black rounded-xl px-3 md:px-5">
+                                        TAILWIND CSS WITH PARALLEX
+                                    </h1>
+                                </div>
+                                <img class="tailwind h-10 w-10 md:h-15 md:w-15 rounded-lg opacity-0 duration-300 ease-in-out shrink-0"
+                                    src="tailwind-svgrepo-com.svg" alt="" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="langs"
+                    class="backdrop w-full sm:w-auto lg:w-[5vw] h-auto lg:h-4/5 bg-white/50 flex flex-row lg:flex-col justify-center lg:justify-around items-center rounded-lg p-2 md:p-3 gap-3 lg:gap-0 z-1 mx-auto lg:mr-10 lg:ml-0 border-2 border-black shrink-0">
+                    <img class="lang w-8 h-8 sm:w-12 sm:h-12 lg:w-20 lg:h-20" src="html-5-svgrepo-com.svg" alt="HTML" />
+                    <img class="lang w-8 h-8 sm:w-12 sm:h-12 lg:w-20 lg:h-20" src="css-3-svgrepo-com.svg" alt="CSS" />
+                    <img class="lang w-8 h-8 sm:w-12 sm:h-12 lg:w-20 lg:h-20" src="javascript-svgrepo-com.svg" alt="JS" />
+                    <img class="lang w-8 h-8 sm:w-12 sm:h-12 lg:w-20 lg:h-20" src="react-javascript-js-framework-facebook-svgrepo-com.svg"
+                        alt="React" />
+                    <img class="lang w-8 h-8 sm:w-12 sm:h-12 lg:w-20 lg:h-20" src="python-svgrepo-com.svg" alt="Python" />
+                </div>
+            </div>
+        </div>
+        <div id="page2"
+            class="min-h-screen lg:h-screen w-screen bg-white overflow-x-hidden px-4 md:px-6 lg:px-10 py-10 lg:py-0 lg:pb-5 flex flex-col items-center justify-around gap-10 lg:gap-0">
+            <div id="heading"
+                class="relative inline-block border-2 border-orange-500 px-3 py-2 lg:py-0 hover:bg-orange-500">
+                <div id="difference" class="flex">
+                    <span class="absolute -top-2 -left-2 h-4 w-4 rounded-full bg-orange-500"></span>
+                    <span class="absolute -top-2 -right-2 h-4 w-4 rounded-full bg-orange-500"></span>
+                    <span class="absolute -bottom-2 -left-2 h-4 w-4 rounded-full bg-orange-500"></span>
+                    <span class="absolute -bottom-2 -right-2 h-4 w-4 rounded-full bg-orange-500"></span>
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-light text-black select-none font-['Anta']">
+                        Projects
+                    </h1>
+                </div>
+            </div>
+            <div id="banner" class="flex flex-col lg:flex-row justify-between items-center gap-10 lg:gap-0 w-full">
+                <div id="preview" class="w-full lg:w-[50%] h-auto lg:h-[90%] bg-transparent flex flex-col items-center">
+                    <video autoplay muted loop playsinline disablepictureinpicture
+                        controlslist="nodownload noplaybackrate noremoteplayback" preload="auto"
+                        class="thisis w-full max-w-full h-auto rounded-tr-3xl rounded-tl-lg rounded-br-lg rounded-bl-lg border-2 md:border-3 lg:border-5 border-blue-500"
+                        src="firstpro.mp4"></video>
+                    <div id="tryout" class="flex items-center justify-around mt-5 gap-5">
+                        <div id="anime" class="relative w-fit mx-auto">
+                            <a id="btn"
+                                class="relative overflow-hidden block border-[3px] border-blue-600 rounded-full px-4 sm:px-5 lg:px-6 py-3 lg:py-4 text-lg sm:text-xl lg:text-3xl font-['Sometype_Mono'] cursor-pointer bg-blue-500 hover:bg-blue-600 transition-all duration-300 hover:scale-101 shadow-lg hover:shadow-blue-500/40"
+                                href="https://mellow-tulumba-fb8674.netlify.app/" target="_blank">
+                                <span id="text1" class="block">
+                                    Click Here To See Live Demo
+                                </span>
+                                <span id="text2"
+                                    class="absolute left-1/2 top-full -translate-x-1/2 whitespace-nowrap cursor-pointer">
+                                    Click Here To See Live Demo
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div id="aboutit" class="flex flex-col items-start h-auto lg:h-full w-full lg:w-[45%] pt-6 lg:pt-20 gap-6 lg:gap-10">
+                    <div id="upper">
+                        <h1
+                            class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-['inter'] select-none bg-black/20 rounded-2xl px-4 py-2 whitespace-normal lg:whitespace-nowrap backdrop-blur-sm">
+                            Dominic Fike - Project
+                        </h1>
+                    </div>
+                    <p id="element2" class="text-base md:text-lg lg:text-2xl w-full lg:w-[80%] font-['Gafata'] select-none "></p>
+                    <div id="tags"
+                        class="relative w-full lg:w-[60%] border-2 border-blue-400 rounded-xl overflow-hidden select-none">
+                        <div id="render" class="absolute left-0 top-0 h-full w-1/3 bg-blue-400 rounded-l-lg "></div>
+
+                        <div id="capsule" class="relative flex w-full items-center">
+                            <h3 id="left" class="flex-1 text-center py-2 z-10 cursor-pointer text-sm md:text-base">
+                                Frontend
+                            </h3>
+
+                            <h3 id="centre" class="flex-1 text-center py-2 z-10 cursor-pointer text-sm md:text-base">
+                                Responsive
+                            </h3>
+
+                            <h3 id="right" class="flex-1 text-center py-2 z-10 cursor-pointer text-sm md:text-base">
+                                Interactive UI
+                            </h3>
+                        </div>
+                    </div>
+                    <div id="used" class="w-full">
+                        <h1 class="text-xl md:text-2xl font-['SUSE_Mono'] mb-5">
+                            Languages <span><i class="ri-percent-line"></i></span>
+                        </h1>
+                        <div id="perce" class="w-full flex flex-col font-['Convergence'] select-none gap-5">
+                            <div id="java"
+                                class="w-[62.38%] bg-yellow-500 h-10 flex items-center justify-center rounded-full text-sm md:text-base">
+                                JAVA - 62.38%
+                            </div>
+
+                            <div id="html"
+                                class="w-[37.62%] bg-orange-500 h-10 flex items-center justify-center rounded-full text-sm md:text-base">
+                                HTML - 37.62%
+                            </div>
+                        </div>
+                        <div id="bottom">
+                            <div id="tricks" class="flex items-center mt-10 select-none">
+                                <i class="left ri-arrow-left-double-line text-4xl md:text-5xl lg:text-6xl cursor-pointer"></i>
+
+                                <h1 class="bg-blue-300 text-xl sm:text-2xl md:text-3xl lg:text-4xl px-3 md:px-4 py-2 rounded-3xl font-['Anta']">
+                                    Change Project
+                                </h1>
+
+                                <i class="right ri-arrow-right-double-line text-4xl md:text-5xl lg:text-6xl cursor-pointer"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div id="page3"
+    class="min-h-screen w-screen bg-white flex flex-col items-center justify-center px-4 md:px-6 lg:px-10 py-16 lg:py-0">
+
+    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-['Anta'] mb-4 text-center">
+        Want To Contact Me?
+    </h1>
+    <p class="text-gray-500 text-base md:text-lg lg:text-xl mb-8 md:mb-10 lg:mb-14 font-['Inter'] text-center">
+        Let's build something amazing together.
+    </p>
+    <div class="grid md:grid-cols-2 gap-6 md:gap-8 w-full max-w-5xl">
+        <a href="#"
+            class="group border-2 border-indigo-500 rounded-3xl p-5 md:p-6 lg:p-8 hover:bg-indigo-500 duration-300">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2
+                        class="text-xl md:text-2xl lg:text-3xl font-bold group-hover:text-white">
+                        Discord
+                    </h2>
+                    <p
+                        class="text-gray-500 mt-2 group-hover:text-gray-200">
+                        iam_eternal96
+                    </p>
+                </div>
+                <i
+                    class="ri-discord-fill text-4xl md:text-5xl lg:text-6xl text-indigo-500 group-hover:text-white"></i>
+
+            </div>
+        </a>
+        <a href="#"
+            class="group border-2 border-pink-500 rounded-3xl p-5 md:p-6 lg:p-8 hover:bg-pink-500 duration-300">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2
+                        class="text-xl md:text-2xl lg:text-3xl font-bold group-hover:text-white">
+                        Instagram
+                    </h2>
+                    <p
+                        class="text-gray-500 mt-2 group-hover:text-gray-200">
+                        @benzyl_acetate_
+                    </p>
+                </div>
+                <i
+                    class="ri-instagram-line text-4xl md:text-5xl lg:text-6xl text-pink-500 group-hover:text-white"></i>
+            </div>
+        </a>
+        <a href="#"
+            class="group border-2 border-gray-800 rounded-3xl p-5 md:p-6 lg:p-8 hover:bg-black duration-300">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h2
+                        class="text-xl md:text-2xl lg:text-3xl font-bold group-hover:text-white">
+                        GitHub
+                    </h2>
+
+                    <p
+                        class="text-gray-500 mt-2 group-hover:text-gray-300">
+                        github.com/Zenitsubavarian
+                    </p>
+                </div>
+                <i
+                    class="ri-github-fill text-4xl md:text-5xl lg:text-6xl group-hover:text-white"></i>
+            </div>
+        </a>
+        <a href="mailto:zenitsu.espier69@email.com"
+            class="group border-2 border-orange-500 rounded-3xl p-5 md:p-6 lg:p-8 hover:bg-orange-500 duration-300">
+
+            <div class="flex items-center justify-between">
+
+                <div>
+                    <h2
+                        class="text-xl md:text-2xl lg:text-3xl font-bold group-hover:text-white">
+                        Email
+                    </h2>
+
+                    <p
+                        class="text-gray-500 mt-2 group-hover:text-gray-200 break-all">
+                        zenitsu.espier69@email.com
+                    </p>
+                </div>
+                <i
+                    class="ri-mail-send-line text-4xl md:text-5xl lg:text-6xl text-orange-500 group-hover:text-white shrink-0 ml-2"></i>
+            </div>
+        </a>
+<a href="https://www.youtube.com/@ZenDev-d8h"
+    target="_blank"
+    class="group border-2 border-red-500 rounded-3xl p-5 md:p-6 lg:p-8 hover:bg-red-500 duration-300">
+    <div class="flex items-center justify-between">
+        <div>
+            <h2 class="text-xl md:text-2xl lg:text-3xl font-bold group-hover:text-white">
+                YouTube
+            </h2>
+            <p class="text-gray-500 mt-2 group-hover:text-gray-200">
+                @zenwebdev
+            </p>
+        </div>
+        <i class="ri-youtube-fill text-4xl md:text-5xl lg:text-6xl text-red-500 group-hover:text-white"></i>
+    </div>
+</a>
+    </div>
+</div>
+    </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.14/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</html>
